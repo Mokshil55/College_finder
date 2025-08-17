@@ -1,0 +1,9 @@
+@reference "./index.css";
+
+.active {
+    @apply text-orange-500 underline underline-offset-5;
+}
+
+.active-button {
+  @apply text-orange-500;
+}
